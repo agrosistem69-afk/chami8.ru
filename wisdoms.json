@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-17",
+ "updated": "2026-12-23",
  "items": [
   {
    "id": 45,
@@ -3020,6 +3020,216 @@
     "ky": "Омар Хайям, рубаилер (кайра баяндоо)",
     "uz": "Umar Xayyom, ruboiylar (erkin bayon)"
    }
+  },
+  {
+   "id": 196,
+   "tag": "tea",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Говорят, в раю текут реки молока и мёда. А ты налей мне одну чашу и вложи её в ладонь. За эту малую радость я отдам тысячу обещанных рек.",
+    "en": "They say rivers of milk and honey flow in paradise. Fill just one cup and put it in my hand. For this small joy I would give a thousand promised rivers.",
+    "es": "Dicen que en el paraíso corren ríos de leche y miel. Llena una sola copa y ponla en mi mano. Por esta pequeña alegría daría mil ríos prometidos.",
+    "ky": "Бейиште сүт менен бал дарыя болуп агат дешет. Сен мага бир эле чыны толтуруп, колума карматчы. Ушул чакан кубаныч үчүн убада кылынган миң дарыядан кечер элем.",
+    "uz": "Jannatda sut va asal daryo bo‘lib oqadi, deyishadi. Sen birgina piyolani to‘ldirib, qo‘limga tut. Shu kichik quvonch uchun va’da qilingan ming daryodan kechardim."
+   },
+   "s": {
+    "ru": "Омар Хайям, рубаи (вольный пересказ) · Ганджур №88",
+    "en": "Omar Khayyam, rubai (freely retold) · Ganjoor #88",
+    "es": "Omar Jayam, rubai (versión libre) · Ganjoor n.º 88",
+    "ky": "Омар Хайям, рубаи (эркин баяндоо) · Ганжур №88",
+    "uz": "Umar Xayyom, ruboiy (erkin bayon) · Ganjoor №88"
+   },
+   "source": "https://ganjoor.net/khayyam/robaee/sh88"
+  },
+  {
+   "id": 197,
+   "tag": "love",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Весна. Мы сидим на краю поля, и ты подаёшь мне чашу. Если я в такую минуту ещё и рая попрошу, чего же я тогда стою?",
+    "en": "It is spring. We sit at the edge of a field and you hand me a cup. If I were to ask for paradise too, what would that say about me?",
+    "es": "Es primavera. Nos sentamos al borde del campo y me ofreces una copa. Si en un momento así pidiera también el paraíso, ¿qué diría eso de mí?",
+    "ky": "Жаз. Экөөбүз талаанын четинде отурабыз, сен мага чыны сундуң. Ушундай көз ирмемде дагы бейишти сурасам, анда менин эмнем калган?",
+    "uz": "Bahor. Dala chetida o‘tiribmiz, sen menga piyola uzatasan. Shunday damda yana jannatni ham so‘rasam, men qanday odam bo‘laman?"
+   },
+   "s": {
+    "ru": "Омар Хайям, рубаи (вольный пересказ) · Ганджур №35",
+    "en": "Omar Khayyam, rubai (freely retold) · Ganjoor #35",
+    "es": "Omar Jayam, rubai (versión libre) · Ganjoor n.º 35",
+    "ky": "Омар Хайям, рубаи (эркин баяндоо) · Ганжур №35",
+    "uz": "Umar Xayyom, ruboiy (erkin bayon) · Ganjoor №35"
+   },
+   "source": "https://ganjoor.net/khayyam/robaee/sh35"
+  },
+  {
+   "id": 198,
+   "tag": "friends",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Хочешь разделить с кем-нибудь чашу? Позови мудрого друга или того, чья улыбка тебе мила. Налей понемногу. Пусть такие встречи остаются праздником.",
+    "en": "Want to share a cup? Invite a wise friend or someone whose smile you love. Pour a little for each of you. Keep these meetings a special occasion.",
+    "es": "¿Quieres compartir una copa? Invita a un amigo sabio o a alguien cuya sonrisa te encante. Sirve un poco a cada uno. Que cada encuentro siga siendo una fiesta.",
+    "ky": "Бирөө менен бир чыныдан ууртагың келеби? Акылман досуңду же жылмаюусу сага жаккан адамды чакыр. Аз-аздан куй. Ар бир жолугушуу майрам бойдон калсын.",
+    "uz": "Bir piyola ustida suhbatlashging keldimi? Dono do‘stingni yoki tabassumi senga yoqadigan kishini chaqir. Oz-ozdan quy. Har bir uchrashuv bayram bo‘lib qolsin."
+   },
+   "s": {
+    "ru": "Омар Хайям, рубаи (вольный пересказ) · Ганджур №109",
+    "en": "Omar Khayyam, rubai (freely retold) · Ganjoor #109",
+    "es": "Omar Jayam, rubai (versión libre) · Ganjoor n.º 109",
+    "ky": "Омар Хайям, рубаи (эркин баяндоо) · Ганжур №109",
+    "uz": "Umar Xayyom, ruboiy (erkin bayon) · Ganjoor №109"
+   },
+   "source": "https://ganjoor.net/khayyam/robaee/sh109"
+  },
+  {
+   "id": 199,
+   "tag": "dream",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Привиделась мне птица на стене древнего Туса. Перед ней лежал череп царя. «Куда же, — спрашивала она, — подевались все твои колокольцы и барабаны?»",
+    "en": "I saw a bird on the ramparts of ancient Tus. A king’s skull lay before it. “Where,” the bird asked, “have all your bells and drums gone?”",
+    "es": "Vi un pájaro en la muralla de la antigua Tus. Ante él yacía la calavera de un rey. «¿Adónde se han ido todas tus campanillas y tus tambores?», le preguntó.",
+    "ky": "Көзүмө байыркы Тус шаарынын дубалында отурган куш көрүндү. Алдында падышанын баш сөөгү жаткан. «Сенин коңгуроолоруң менен добулбастарың кайда кетти?» — деп сурады куш.",
+    "uz": "Ko‘z oldimda qadimiy Tus devorida o‘tirgan qush gavdalandi. Qarshisida podshohning bosh suyagi yotardi. «Qani sening qo‘ng‘iroqlaring va nog‘oralaring?» deb so‘radi qush."
+   },
+   "s": {
+    "ru": "Омар Хайям, рубаи (вольный пересказ) · Ганджур №114",
+    "en": "Omar Khayyam, rubai (freely retold) · Ganjoor #114",
+    "es": "Omar Jayam, rubai (versión libre) · Ganjoor n.º 114",
+    "ky": "Омар Хайям, рубаи (эркин баяндоо) · Ганжур №114",
+    "uz": "Umar Xayyom, ruboiy (erkin bayon) · Ganjoor №114"
+   },
+   "source": "https://ganjoor.net/khayyam/robaee/sh114"
+  },
+  {
+   "id": 200,
+   "tag": "life",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "В поисках счастья я всё тороплю свой разум. А он по сто раз на дню напоминает мне, что трава после покоса отрастёт снова, а этот час — нет.",
+    "en": "I keep urging my mind on in its search for happiness. A hundred times a day it reminds me that grass grows back after mowing, but this hour will not.",
+    "es": "Le meto prisa a mi mente para que encuentre la felicidad. Y cien veces al día me recuerda que la hierba vuelve a crecer después de la siega, pero esta hora no volverá.",
+    "ky": "Бакыт издеп, акылымды улам шаштырам. Ал болсо күнүнө жүз ирет эскертет. Чабылган чөп кайра өсөт, ал эми бул саат кайтып келбейт.",
+    "uz": "Baxt izlab, aqlimni tinmay shoshiraman. U esa kuniga yuz bor eslatadi. O‘rilgan o‘t yana o‘sadi, bu soat esa qaytmaydi."
+   },
+   "s": {
+    "ru": "Омар Хайям, рубаи (вольный пересказ) · Ганджур №65",
+    "en": "Omar Khayyam, rubai (freely retold) · Ganjoor #65",
+    "es": "Omar Jayam, rubai (versión libre) · Ganjoor n.º 65",
+    "ky": "Омар Хайям, рубаи (эркин баяндоо) · Ганжур №65",
+    "uz": "Umar Xayyom, ruboiy (erkin bayon) · Ganjoor №65"
+   },
+   "source": "https://ganjoor.net/khayyam/robaee/sh65"
+  },
+  {
+   "id": 201,
+   "tag": "tea",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Подай мне рубин в самом простом стекле. Как хорошо он умеет хранить тайны! А время, отведённое нам на земле, уже пролетает мимо, как ветер.",
+    "en": "Bring me a ruby in the plainest glass. What a keeper of secrets it is! And our time on earth is already blowing past like the wind.",
+    "es": "Tráeme un rubí en la copa de vidrio más sencilla. ¡Qué bien sabe guardar secretos! Y nuestro tiempo en la tierra ya pasa como el viento.",
+    "ky": "Жөнөкөй айнек чөйчөккө куюлган жакутту мага сунчу. Сырды кандай жакшы сактайт десең! Жер үстүндөгү өмүрүбүз болсо шамалдай зымырап өтүп барат.",
+    "uz": "Eng oddiy shisha qadahda menga yoqut keltir. Sir saqlashni naqadar yaxshi biladi u! Yer yuzidagi umrimiz esa shamolday o‘tib boryapti."
+   },
+   "s": {
+    "ru": "Омар Хайям, рубаи (вольный пересказ) · Ганджур №99",
+    "en": "Omar Khayyam, rubai (freely retold) · Ganjoor #99",
+    "es": "Omar Jayam, rubai (versión libre) · Ganjoor n.º 99",
+    "ky": "Омар Хайям, рубаи (эркин баяндоо) · Ганжур №99",
+    "uz": "Umar Xayyom, ruboiy (erkin bayon) · Ganjoor №99"
+   },
+   "source": "https://ganjoor.net/khayyam/robaee/sh99"
+  },
+  {
+   "id": 202,
+   "tag": "dream",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Земля показалась мне огромным ковром, на котором спят люди. Я заглянул дальше, в пустыню небытия, и увидел рядом тех, кто уже ушёл, и тех, кто ещё не родился.",
+    "en": "The earth seemed a vast carpet covered with sleepers. I looked farther into the desert of nothingness and saw those who had gone and those yet to be born, side by side.",
+    "es": "La tierra me pareció una inmensa alfombra cubierta de durmientes. Miré más allá, al desierto de la nada, y vi juntos a quienes ya se fueron y a quienes aún no han nacido.",
+    "ky": "Жер мага адамдар уктап жаткан эбегейсиз чоң килемдей көрүндү. Андан ары, жоктуктун чөлүнө көз чаптырсам, бул дүйнөдөн өткөндөр менен али төрөлө электер катар экен.",
+    "uz": "Yer ko‘zimga odamlar uxlab yotgan ulkan gilamday ko‘rindi. Uzoqroqqa, yo‘qlik sahrosiga qarasam, olamdan o‘tganlar bilan hali tug‘ilmaganlar yonma-yon ekan."
+   },
+   "s": {
+    "ru": "Приписывается Омару Хайяму (пересказ) · Ганджур №125",
+    "en": "Attributed to Omar Khayyam (retold) · Ganjoor #125",
+    "es": "Atribuido a Omar Jayam (versión libre) · Ganjoor n.º 125",
+    "ky": "Омар Хайямга таандык делген рубаи (эркин баяндоо) · Ганжур №125",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiy (erkin bayon) · Ganjoor №125"
+   },
+   "source": "https://ganjoor.net/khayyam/robaee/sh125"
+  },
+  {
+   "id": 203,
+   "tag": "life",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Мы приходим и уходим по кругу. Попробуй поставить палец на то место, где он начинается. Вот так же трудно ответить, откуда мы пришли и куда уйдём.",
+    "en": "Our comings and goings trace a circle. Try putting your finger on the spot where it begins. It is just as hard to say where we came from and where we go.",
+    "es": "Nuestras idas y venidas dibujan un círculo. Intenta señalar con el dedo dónde empieza. Igual de difícil es decir de dónde venimos y adónde vamos.",
+    "ky": "Келип-кетип жүрүп бир айлана чийебиз. Ал кайсы жерден башталарын сөөмөйүң менен көрсөтүп көрчү. Кайдан келгенибизди, кайда кетерибизди айтуу да ошончолук кыйын.",
+    "uz": "Kelib-ketishimiz bir doira chizadi. U qayerdan boshlanishini barmog‘ing bilan ko‘rsatib ko‘r. Qayerdan kelib, qayerga ketishimizni aytish ham shunchalik qiyin."
+   },
+   "s": {
+    "ru": "Омар Хайям, рубаи (вольный пересказ) · Ганджур №34",
+    "en": "Omar Khayyam, rubai (freely retold) · Ganjoor #34",
+    "es": "Omar Jayam, rubai (versión libre) · Ganjoor n.º 34",
+    "ky": "Омар Хайям, рубаи (эркин баяндоо) · Ганжур №34",
+    "uz": "Umar Xayyom, ruboiy (erkin bayon) · Ganjoor №34"
+   },
+   "source": "https://ganjoor.net/khayyam/robaee/sh34"
+  },
+  {
+   "id": 204,
+   "tag": "love",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Как мало мне теперь нужно от мира. В одной руке чаша, на другую лёг локон любимой. Хочу посидеть так ещё немного, пока эти короткие дни не пролетели.",
+    "en": "How little I ask of the world now. A cup in one hand, a lock of my beloved’s hair resting on the other. Let me sit like this a little longer before these short days fly by.",
+    "es": "Qué poco le pido ya al mundo. En una mano tengo una copa y sobre la otra descansa un rizo de mi amada. Déjame quedarme así un rato más, antes de que pasen volando estos días tan breves.",
+    "ky": "Эми дүйнөдөн сураганым кандай аз. Бир колумда чөйчөк, экинчисине сүйгөнүмдүн бир тал тармал чачы түшүп турат. Ушул кыска күндөр учуп өтө электе дагы бир аз ушинтип отура турайынчы.",
+    "uz": "Endi dunyodan naqadar oz narsa so‘rayman. Bir qo‘limda qadah, ikkinchisiga sevgilimning bir tutam sochi tushgan. Shu qisqa kunlar uchib ketguncha yana bir oz shunday o‘tiray."
+   },
+   "s": {
+    "ru": "Омар Хайям, рубаи (вольный пересказ) · Ганджур №83",
+    "en": "Omar Khayyam, rubai (freely retold) · Ganjoor #83",
+    "es": "Omar Jayam, rubai (versión libre) · Ganjoor n.º 83",
+    "ky": "Омар Хайям, рубаи (эркин баяндоо) · Ганжур №83",
+    "uz": "Umar Xayyom, ruboiy (erkin bayon) · Ganjoor №83"
+   },
+   "source": "https://ganjoor.net/khayyam/robaee/sh83"
+  },
+  {
+   "id": 205,
+   "tag": "friends",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Мы забрались в тихий уголок. Кто-то играет, на одежде пятна от вина. И до того нам хорошо вместе, что на целый вечер мы забыли и о награде, и о наказании.",
+    "en": "We found a quiet corner. Someone is playing music and our clothes are stained with wine. We are so happy together that for one whole evening we forget both reward and punishment.",
+    "es": "Nos refugiamos en un rincón tranquilo. Alguien toca música y tenemos la ropa manchada de vino. Estamos tan a gusto juntos que por una noche olvidamos tanto el premio como el castigo.",
+    "ky": "Тынч бир бурчка чогулдук. Бирөө күү чертип жатат, кийимибизде шараптын тагы. Чогуу отурган ушунчалык жагымдуу экен, кеч бою сыйлыкты да, жазаны да унутуп койдук.",
+    "uz": "Bir sokin burchakka yig‘ildik. Kimdir kuy chalyapti, kiyimimizda sharob dog‘lari. Birga o‘tirish shunchalik maroqliki, butun oqshom mukofotni ham, jazoni ham unutdik."
+   },
+   "s": {
+    "ru": "Омар Хайям, рубаи (вольный пересказ) · Ганджур №6",
+    "en": "Omar Khayyam, rubai (freely retold) · Ganjoor #6",
+    "es": "Omar Jayam, rubai (versión libre) · Ganjoor n.º 6",
+    "ky": "Омар Хайям, рубаи (эркин баяндоо) · Ганжур №6",
+    "uz": "Umar Xayyom, ruboiy (erkin bayon) · Ganjoor №6"
+   },
+   "source": "https://ganjoor.net/khayyam/robaee/sh6"
   }
  ]
 }
