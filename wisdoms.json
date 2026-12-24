@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "items": [
   {
    "id": 45,
@@ -3230,6 +3230,216 @@
     "uz": "Umar Xayyom, ruboiy (erkin bayon) · Ganjoor №6"
    },
    "source": "https://ganjoor.net/khayyam/robaee/sh6"
+  },
+  {
+   "id": 206,
+   "tag": "tea",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Вино жжёт, как огонь. Только знаешь, что в этом огне сгорает? Печаль. А сам оживаешь, словно глотнул живой воды.",
+    "en": "Wine burns like fire. And what goes up in flames? Sorrow. You come alive again, as if you’d tasted the water of life.",
+    "es": "El vino arde como el fuego. ¿Y sabes qué se quema en esa llama? La pena. Tú revives como si hubieras bebido del agua de la vida.",
+    "ky": "Шарап оттой күйгүзөт. Ошол отто эмне күйөт дейсиң? Кайгы. Өзүң болсо өмүр суусунан ууртагандай жандана түшөсүң.",
+    "uz": "Sharob olovdek kuydiradi. Shu olovda nima yonadi, bilasanmi? G‘am. O‘zing esa obi hayotdan bir ho‘plagandek jonlanasan."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · Ганджур №108",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Ganjoor #108",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · Ganjoor n.º 108",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Ганжур №108",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ganjoor №108"
+   },
+   "source": "https://ganjoor.net/khayyam/robaee/sh108"
+  },
+  {
+   "id": 207,
+   "tag": "tea",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Пока ждёшь, что все сомнения развеются, так и просидишь всю жизнь. Я пока подержу чашу в руке. В том, чего мы не знаем, трезвый смыслит ровно столько же, сколько хмельной.",
+    "en": "Wait for every doubt to clear and you’ll sit there all your life. I’ll keep my cup in hand. When it comes to the unknown, a sober man knows just as much as a drunk.",
+    "es": "Si esperas a que se despejen todas las dudas, te pasarás la vida esperando. Yo me quedo con la copa en la mano. De lo desconocido sabe tanto el sobrio como el borracho.",
+    "ky": "Күмөнүмдүн баары тарасын деп күтсөң, өмүрүң өтүп кетет. Мен болсо чөйчөгүмдү колумдан түшүрбөйүн. Бизге белгисиз нерсени соо киши деле мастан артык билбейт.",
+    "uz": "Hamma shubham tarqasin deb kutib o‘tirsang, umring o‘tib ketadi. Men qadahimni qo‘ldan qo‘ymay turay. Bizga noma’lum narsani hushyor odam ham mastdan ortiq bilmaydi."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · Ганджур №28",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Ganjoor #28",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · Ganjoor n.º 28",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Ганжур №28",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ganjoor №28"
+   },
+   "source": "https://ganjoor.net/khayyam/robaee/sh28"
+  },
+  {
+   "id": 208,
+   "tag": "dream",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "От тех, кто спит в могилах, осталась пыль. Даже пылинки разлетелись врозь. Что за вино они пили, если до самого Судного дня ничто на свете их не разбудит?",
+    "en": "Dust is all that remains of those asleep in their graves. Even the grains of dust have drifted apart. What wine did they drink that nothing can wake them till the Day of Judgement?",
+    "es": "De quienes duermen en sus tumbas solo queda polvo. Hasta las motas se han dispersado. ¿Qué vino habrán bebido para que nada los despierte hasta el día del Juicio?",
+    "ky": "Мүрзөдө уктап жаткандардан чаң гана калды. Чаңдын бүртүктөрү да туш-тушка учуп кетти. Кыяматка чейин эч нерсе ойгото албагыдай алар кандай шарап ичишти экен?",
+    "uz": "Qabrda uxlab yotganlardan faqat tuproq qoldi. Hatto chang zarralari ham har tomonga sochildi. Qiyomatgacha hech narsa uyg‘ota olmaydigan darajada qanday sharob ichishgan ekan?"
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · Ганджур №104",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Ganjoor #104",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · Ganjoor n.º 104",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Ганжур №104",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ganjoor №104"
+   },
+   "source": "https://ganjoor.net/khayyam/robaee/sh104"
+  },
+  {
+   "id": 209,
+   "tag": "dream",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Купил я у гончара кувшин, а он и давай открывать мне свои тайны. «Был я царём, — говорит, — пил из золотой чаши. А теперь из меня пьёт всякий, кому с утра худо».",
+    "en": "I bought a jug from a potter and it began spilling its secrets. “I was a king,” it said. “I drank from a golden cup. Now anyone with a hangover drinks from me.”",
+    "es": "Le compré un cántaro a un alfarero y el cántaro empezó a contarme sus secretos. «Fui rey —me dijo— y bebía en copa de oro. Ahora bebe de mí cualquiera que tenga resaca».",
+    "ky": "Карапачыдан кумура сатып алсам, ал мага сырларын айта баштады. «Бир кезде падыша элем, — деди ал. — Алтын чөйчөктөн иччүмүн. Эми башы ооруп ойгонгон ар ким менден ичет».",
+    "uz": "Kuloldan bir ko‘za sotib olsam, u menga sirlarini ayta ketdi. «Bir vaqtlar shoh edim, — dedi u. — Oltin jomdan ichardim. Endi esa ertalab boshi og‘rigan har kim mendan ichadi»."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · Ганджур №159",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Ganjoor #159",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · Ganjoor n.º 159",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Ганжур №159",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ganjoor №159"
+   },
+   "source": "https://ganjoor.net/khayyam/robaee/sh159"
+  },
+  {
+   "id": 210,
+   "tag": "love",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Слышишь, любимая? Говорят, распустились розы. Вели налить нам вина, только понемногу. А вести о райских дворцах и адском огне пусть себе ходят без нас.",
+    "en": "Did you hear, my love? They say the roses are out. Ask them to pour us a little wine, just a little. Let the tales of heavenly palaces and hellfire go round without us.",
+    "es": "¿Oyes, amor mío? Dicen que ya se abrieron las rosas. Pide que nos sirvan un poco de vino, solo un poco. Que los cuentos de palacios celestiales y fuegos del infierno sigan circulando sin nosotros.",
+    "ky": "Уктуңбу, сүйгөнүм? Розалар ачылыптыр дешет. Бизге аз-аздан шарап куйдуруп койчу. Бейиштин сарайлары менен тозоктун оту тууралуу кептер бизсиз эле айтыла берсин.",
+    "uz": "Eshitdingmi, sevgilim? Atirgullar ochilibdi, deyishadi. Bizga oz-ozdan sharob quydir. Jannat qasrlari bilan do‘zax olovi haqidagi gaplar bizsiz ham aylanaversin."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · Ганджур №76",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Ganjoor #76",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · Ganjoor n.º 76",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Ганжур №76",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ganjoor №76"
+   },
+   "source": "https://ganjoor.net/khayyam/robaee/sh76"
+  },
+  {
+   "id": 211,
+   "tag": "love",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Вечен ли мир или у него было начало? Когда я уйду, какая мне будет разница? Вот провести свой короткий век без вина и без тебя, любимая, — это была бы ошибка.",
+    "en": "Has the world always been here or did it have a beginning? Once I’m gone, what difference will it make to me? To spend my brief stay without wine and without you, my love, would be a great mistake.",
+    "es": "¿Ha existido siempre el mundo o tuvo un principio? Cuando me vaya, ¿qué más me dará? Pasar mi breve estancia sin vino y sin ti, amor mío, sí que sería un error.",
+    "ky": "Дүйнө башынан эле бар беле же бир кезде жаралдыбы? Мен кеткен соң мунун мага эмне айырмасы бар? Ушул кыска өмүрүмдү шарапсыз, сенсиз өткөрсөм, сүйгөнүм, ошондо чоң жаңылыштык кылмакмын.",
+    "uz": "Dunyo azaldan bormidi yoki bir payt yaratilganmi? Men ketgach, buning menga nima farqi bor? Mana shu qisqa umrimni sharobsiz, sensiz o‘tkazsam, sevgilim, katta xato qilgan bo‘lardim."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · Ганджур №127",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Ganjoor #127",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · Ganjoor n.º 127",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Ганжур №127",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ganjoor №127"
+   },
+   "source": "https://ganjoor.net/khayyam/robaee/sh127"
+  },
+  {
+   "id": 212,
+   "tag": "life",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Время гнёт мне спину, всё валится из рук. Тут и душа собралась в дорогу. «Погоди, — прошу, — не уходи!» А она мне в ответ: «Как же мне остаться? Дом-то рушится».",
+    "en": "Time bends my back and everything slips through my fingers. Now my soul is packing to leave. “Wait,” I beg, “don’t go!” “How can I stay?” she says. “The house is falling down.”",
+    "es": "El tiempo me encorva la espalda y todo se me cae de las manos. Ahora hasta el alma se prepara para irse. «¡Espera, no te vayas!», le ruego. «¿Cómo voy a quedarme? —me dice—. Se me viene la casa encima».",
+    "ky": "Убакыт белимди бүктү, колумдан иш келбей калды. Эми жаным да жолго камынды. «Кое турчу, кетпечи!» — деп жалындым. «Кантип калам? Үй урап баратпайбы», — деди жаным.",
+    "uz": "Vaqt belimni bukdi, qo‘limdan ish kelmay qoldi. Endi jonim ham yo‘lga otlandi. «Shoshma, ketma!» deb yolvordim. «Qanday qolay? Uy qulab tushyapti-ku», dedi jonim."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · Ганджур №67",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Ganjoor #67",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · Ganjoor n.º 67",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Ганжур №67",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ganjoor №67"
+   },
+   "source": "https://ganjoor.net/khayyam/robaee/sh67"
+  },
+  {
+   "id": 213,
+   "tag": "life",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Ни дня мне не удавалось вырваться из мирских забот, ни на миг я не был доволен собой. Столько лет хожу у жизни в учениках, а мастером житейских дел так и не стал.",
+    "en": "Not a day free of worldly cares, not a moment when I was pleased with myself. I’ve been life’s apprentice for years and still haven’t mastered the art of living.",
+    "es": "Ni un día libre de las ataduras del mundo, ni un instante satisfecho de mí mismo. Llevo años de aprendiz de la vida y aún no domino el oficio de vivir.",
+    "ky": "Бир күн да дүйнөнүн түйшүгүнөн бошонбодум, бир көз ирмем да өзүмө ыраазы болбодум. Канча жылдан бери турмушка шакиртмин, бирок жашоонун устасы боло элекмин.",
+    "uz": "Bir kun ham dunyo tashvishlaridan qutulmadim, bir lahza ham o‘zimdan ko‘nglim to‘lmadi. Shuncha yildan beri hayotga shogirdman, ammo yashashga hali ham usta bo‘lolmadim."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · Ганджур №135",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Ganjoor #135",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · Ganjoor n.º 135",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Ганжур №135",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ganjoor №135"
+   },
+   "source": "https://ganjoor.net/khayyam/robaee/sh135"
+  },
+  {
+   "id": 214,
+   "tag": "friends",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Пока в теле всё в ладу, порадуйся, даже если жизнь с тобой несправедлива. Держись мудрых людей. Ведь что такое мы сами? Горстка пыли, ветерок да вздох.",
+    "en": "While your body is in harmony, take joy even if life treats you unfairly. Keep company with the wise. What are we, after all? A handful of dust, a breeze and a breath.",
+    "es": "Mientras tu cuerpo esté en armonía, alégrate aunque la vida te trate mal. Rodéate de gente sabia. Al fin y al cabo, ¿qué somos? Un puñado de polvo, una brisa y un suspiro.",
+    "ky": "Дениң сак кезде, турмуш сага калыс болбосо да, кубанып жаша. Акылман адамдар менен жолдош бол. Өзүбүз деле кимбиз? Бир ууч топурак, сыдырым жел, бир дем.",
+    "uz": "Tanang sog‘ ekan, hayot senga adolatsizlik qilsa ham, shod yasha. Donolar bilan do‘st bo‘l. Axir o‘zimiz nimamiz? Bir siqim tuproq, bir shabada va bir nafas."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · Ганджур №23",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Ganjoor #23",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · Ganjoor n.º 23",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Ганжур №23",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ganjoor №23"
+   },
+   "source": "https://ganjoor.net/khayyam/robaee/sh23"
+  },
+  {
+   "id": 215,
+   "tag": "friends",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "У меня горе всё тянется, у тебя веселье в разгаре. Думаешь, так и будет? У судьбы за занавесом припасена ещё тысяча представлений.",
+    "en": "My sorrow drags on while your merriment is in full swing. Think it’ll stay that way? Fate has a thousand more shows waiting in the wings.",
+    "es": "Mi pena se alarga y tú estás en plena fiesta. ¿Crees que seguirá así? Tras el telón, el destino tiene preparadas mil funciones más.",
+    "ky": "Менин кайгым созулуп кетти, сенин шаан-шөкөтүң кызып турган кез. Ушундай бойдон калат дейсиңби? Тагдыр көшөгөнүн артында дагы миң оюн камдап койгон.",
+    "uz": "Mening g‘amim cho‘zilib ketdi, sening bazming avjida. Shunday davom etadi deb o‘ylaysanmi? Taqdir parda ortida yana mingta tomosha tayyorlab qo‘ygan."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · Ганджур №84",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Ganjoor #84",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · Ganjoor n.º 84",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Ганжур №84",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ganjoor №84"
+   },
+   "source": "https://ganjoor.net/khayyam/robaee/sh84"
   }
  ]
 }
