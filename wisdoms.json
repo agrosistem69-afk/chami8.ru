@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "items": [
   {
    "id": 45,
@@ -3860,6 +3860,216 @@
     "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ramazoniy nashri №409"
    },
    "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_%28%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D8%B1%D9%85%D8%B6%D8%A7%D9%86%DB%8C%29/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B4%DB%B0%DB%B1_%E2%80%94_%DB%B4%DB%B8%DB%B0#:~:text=%DA%86%D9%86%D8%AF%20%D8%A7%D8%B2%20%D9%BE%DB%8C%20%D8%AD%D8%B1%D8%B5%20%D9%88%20%D8%A2%D8%B2%20%D8%AA%D9%86%20%D9%81%D8%B1%D8%B3%D9%88%D8%AF%D9%87"
+  },
+  {
+   "id": 236,
+   "tag": "tea",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "О моей печали, виночерпий, уже все наслышаны. А теперь и веселью моему меры нет. Волосы у меня белым-белы, а от твоего вина в сердце снова весна.",
+    "en": "Everyone’s heard of my sorrow, cupbearer. Now there’s no end to my merriment either. My hair is white as snow, yet your wine has brought spring back to my heart.",
+    "es": "De mis penas, copero, ya ha oído hablar todo el mundo. Y ahora mi alegría tampoco tiene medida. Tengo el pelo blanco como la nieve y con tu vino ha vuelto la primavera a mi corazón.",
+    "ky": "Эй, шарапчы, менин кайгымды укпаган киши калбады. Эми кубанычымдын да чеги жок. Чачым аппак, бирок сенин шарабыңдан жүрөгүмө кайра жаз келди.",
+    "uz": "Ey soqiy, g‘amimni eshitmagan odam qolmadi. Endi quvonchimning ham cheki yo‘q. Sochim oppoq, ammo sening sharobingdan ko‘nglimga yana bahor qaytdi."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Рамезани №98",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Ramezani ed. #98",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de Ramezani n.º 98",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Рамезанинин басылмасы №98",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ramazoniy nashri №98"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_%28%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D8%B1%D9%85%D8%B6%D8%A7%D9%86%DB%8C%29/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B1_%E2%80%94_%DB%B1%DB%B0%DB%B0#:~:text=%D8%B3%D8%A7%D9%82%DB%8C%20%D8%BA%D9%85%20%D9%85%D9%86%20%D8%A8%D9%84%D9%86%D8%AF%20%D8%A2%D9%88%D8%A7%D8%B2%D9%87%20%D8%B4%D8%AF%D8%B3%D8%AA"
+  },
+  {
+   "id": 237,
+   "tag": "tea",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Я пью, да не буяню. Если за чем и тянусь, то только за чашей. Знаешь, почему я поклоняюсь вину? Чтобы не поклоняться, как ты, самому себе.",
+    "en": "I drink, but I don’t make a drunken scene. The only thing I reach for is my cup. Why am I such a devotee of wine? So I don’t end up worshipping myself the way you do.",
+    "es": "Bebo, pero no armo escándalos de borracho. Solo alargo la mano para tomar la copa. ¿Sabes por qué venero tanto el vino? Para no acabar adorándome a mí mismo, como haces tú.",
+    "ky": "Шарап ичем, бирок мас болуп чыр чыгарбайм. Колумду чөйчөккө гана сунам. Шарапты эмнеге мынча аздектегенимди билесиңби? Сага окшоп өзүмө өзүм сыйынып калбайын дейм.",
+    "uz": "Sharob ichaman, lekin mast bo‘lib to‘polon qilmayman. Qo‘limni faqat qadahga uzataman. Nega sharobga bunchalik sig‘inishimni bilasanmi? Senga o‘xshab o‘zimga o‘zim sig‘inib qolmaslik uchun."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Рамезани №364",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Ramezani ed. #364",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de Ramezani n.º 364",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Рамезанинин басылмасы №364",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ramazoniy nashri №364"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_%28%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D8%B1%D9%85%D8%B6%D8%A7%D9%86%DB%8C%29/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B3%DB%B0%DB%B1_%E2%80%94_%DB%B4%DB%B0%DB%B0#:~:text=%D9%85%D9%86%20%D8%A8%D8%A7%D8%AF%D9%87%20%D8%AE%D9%88%D8%B1%D9%85%20%D9%88%D9%84%DB%8C%DA%A9%20%D9%85%D8%B3%D8%AA%DB%8C%20%D9%86%DA%A9%D9%86%D9%85"
+  },
+  {
+   "id": 238,
+   "tag": "dream",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Пусть хоть весь мир покатится мячом по переулку, а я посплю хмельной в канаве. Вчера в таверне меня оставляли в залог. Хозяин всё приговаривал: «Вот это я понимаю, залог!»",
+    "en": "Let the whole world roll down the lane like a ball. I’m sleeping off the wine in a ditch. Last night they offered me as security at the tavern. “Now that’s what I call a pledge!” the tavern keeper kept saying.",
+    "es": "Que ruede el mundo entero como una pelota por el callejón. Yo duermo la mona en la cuneta. Anoche me dejaron en prenda en la taberna. «¡Eso sí que es una buena garantía!», repetía el tabernero.",
+    "ky": "Бүт дүйнө көчөдө топтой тоголонсо да, мен арыкта мас болуп уктап жатам. Кечээ мени шарапканада күрөөгө коюшту. Ээси болсо «Мына сага сонун күрөө!» деп кайра-кайра айтып жатты.",
+    "uz": "Butun dunyo ko‘chada koptokdek dumalasa ham, men ariqda mast bo‘lib uxlab yotibman. Kecha mayxonada meni garovga qo‘yishdi. Mayxonachi esa «Mana buni garov desa bo‘ladi!» deb takrorlardi."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Рамезани №467",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Ramezani ed. #467",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de Ramezani n.º 467",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Рамезанинин басылмасы №467",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ramazoniy nashri №467"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_%28%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D8%B1%D9%85%D8%B6%D8%A7%D9%86%DB%8C%29/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B4%DB%B0%DB%B1_%E2%80%94_%DB%B4%DB%B8%DB%B0#:~:text=%D8%B9%D8%A7%D9%84%D9%85%20%D9%87%D9%85%D9%87%20%DA%AF%D8%B1%DA%86%D9%87%20%DA%AF%D9%88%DB%8C%20%DA%AF%D8%B1%D8%AF%D8%AF%20%D8%A8%DA%A9%D9%88%DB%8C"
+  },
+  {
+   "id": 239,
+   "tag": "dream",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Вставай, виночерпий, скидывай одеяло! Перелей вино из кувшина в чашу, пока из чаши моего черепа не сделали кувшин.",
+    "en": "Up, cupbearer, throw off the covers! Pour the wine from the jug into my bowl before they make a jug out of the bowl of my skull.",
+    "es": "¡Arriba, copero, quítate las mantas! Pasa el vino del cántaro al cuenco antes de que hagan un cántaro con el cuenco de mi cráneo.",
+    "ky": "Тур, шарапчы, жуурканыңды серпип сал! Баш сөөгүмдүн чөйчөгүнөн кумура жасап коё электе, кумурадагы шарапты чөйчөгүмө куй.",
+    "uz": "Tur, soqiy, ko‘rpangni otib tashla! Boshimning kosasidan ko‘za yasab qo‘yishmasidan burun ko‘zadagi sharobni kosamga quy."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Рамезани №434",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Ramezani ed. #434",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de Ramezani n.º 434",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Рамезанинин басылмасы №434",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ramazoniy nashri №434"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_%28%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D8%B1%D9%85%D8%B6%D8%A7%D9%86%DB%8C%29/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B4%DB%B0%DB%B1_%E2%80%94_%DB%B4%DB%B8%DB%B0#:~:text=%D8%A8%D8%B1%D8%AC%D9%87%20%D8%A8%D8%B1%D8%AC%D9%87%20%D8%B2%20%D8%AC%D8%A7%D9%85%D9%87%20%D8%AE%D9%88%D8%A7%D8%A8%20%D8%A7%DB%8C%20%D8%B3%D8%A7%D9%82%DB%8C"
+  },
+  {
+   "id": 240,
+   "tag": "love",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Долго я искал в этом неверном мире, с чем бы тебя сравнить. Скажу прямо, луне далеко до сияния твоего лица. Да и кипарис, по правде говоря, не так строен, как ты.",
+    "en": "I’ve searched this fickle world for something to compare you to. Frankly, the moon can’t match the radiance of your face. And in all honesty, the cypress isn’t half as graceful as you.",
+    "es": "Llevo tiempo buscando en este mundo inconstante con qué compararte. Te lo digo sin rodeos, la luna no brilla tanto como tu rostro. Y a decir verdad, ni el ciprés tiene tu esbeltez.",
+    "ky": "Бул туруксуз дүйнөдөн сени эмнеге салыштырсам деп көп издедим. Ачыгын айтсам, ай да сенин жүзүңдөй жаркырабайт. Чынын айтсам, кипарис да сендей сымбаттуу эмес.",
+    "uz": "Bu bevafo dunyoda seni nimaga qiyoslashni uzoq izladim. Ochig‘ini aytsam, oy ham yuzingdek porlamaydi. Rostini aytsam, sarv ham sendek xushqomat emas."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Рамезани №82",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Ramezani ed. #82",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de Ramezani n.º 82",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Рамезанинин басылмасы №82",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ramazoniy nashri №82"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_%28%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D8%B1%D9%85%D8%B6%D8%A7%D9%86%DB%8C%29/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B1_%E2%80%94_%DB%B1%DB%B0%DB%B0#:~:text=%D8%AF%D8%B1%20%D8%B9%D8%A7%D9%84%D9%85%20%D8%A8%DB%8C%20%D9%88%D9%81%D8%A7%20%DA%A9%D9%87%20%D9%85%D9%86%D8%B2%D9%84%DA%AF%D9%87%20%D9%85%D8%A7%D8%B3%D8%AA"
+  },
+  {
+   "id": 241,
+   "tag": "love",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Твои щёки румяней лепестков шиповника. А твой лукавый взгляд мог бы сесть за шахматы с самим царём Вавилона и дать ему фору в коня, ладью, слона, пешку и ферзя!",
+    "en": "Your cheeks can give the wild rose a head start. And that sly glance of yours could take on the king of Babylon himself at chess, giving him odds of a knight, a rook, a bishop, a pawn and a queen!",
+    "es": "Tus mejillas pueden darle ventaja a la rosa silvestre. ¡Y tu mirada pícara podría jugar al ajedrez con el mismísimo rey de Babilonia y darle de ventaja un caballo, una torre, un alfil, un peón y la dama!",
+    "ky": "Сенин бетиңдин кызылына итмурундун гүлү да тең келбейт. Ал эми кыя карашың Бабылдын падышасы менен шахмат ойносо, ага атын, мунарасын, пилин, бир пешкасын, атүгүл вазирин да алдын ала берип коймок!",
+    "uz": "Yuzingning go‘zalligi oldida nasrin guli ham ojiz. O‘sha sho‘x qarashing Bobil shohining o‘zi bilan shaxmat o‘ynasa, unga ot, rux, fil, piyoda va hatto farzinni ham oldindan berib qo‘yardi!"
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Рамезани №143",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Ramezani ed. #143",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de Ramezani n.º 143",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Рамезанинин басылмасы №143",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ramazoniy nashri №143"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_%28%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D8%B1%D9%85%D8%B6%D8%A7%D9%86%DB%8C%29/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B1%DB%B0%DB%B1_%E2%80%94_%DB%B2%DB%B0%DB%B0#:~:text=%D8%A7%DB%8C%20%D8%B9%D8%A7%D8%B1%D8%B6%20%D8%AA%D9%88%20%D9%86%D9%87%D8%A7%D8%AF%D9%87%20%D8%A8%D8%B1%20%D9%86%D8%B3%D8%B1%DB%8C%D9%86%20%D8%B7%D8%B1%D8%AD"
+  },
+  {
+   "id": 242,
+   "tag": "life",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Перо судьбы обошлось без меня. Почему же за всё, что оно написало, отвечаю я? И за добро, и за зло? Вчера решали без меня, сегодня без нас обоих. За что же завтра меня позовут на суд?",
+    "en": "Fate’s pen had no need of me. Why must I answer for all it wrote, good and bad alike? Yesterday it managed without me, today without either of us. On what grounds will I be called to judgement tomorrow?",
+    "es": "La pluma del destino escribió sin contar conmigo. ¿Por qué he de responder yo de lo bueno y lo malo que escribió? Ayer prescindió de mí, hoy de los dos. ¿Con qué derecho me llamarán mañana a juicio?",
+    "ky": "Тагдырдын калеми менсиз эле жазды. Анда анын жазган жакшысына да, жаманына да эмнеге мен жооп берем? Кечээ менсиз чечишти, бүгүн экөөбүзсүз. Эртең мени эмнеге сотко чакырышат?",
+    "uz": "Taqdir qalami mensiz ham yozaverdi. U yozgan yaxshi-yu yomon ishga nega men javob beray? Kecha mensiz hal qilishdi, bugun ikkimizsiz. Ertaga meni nima asosda sudga chaqirishadi?"
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · Ганджур №70",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Ganjoor #70",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · Ganjoor n.º 70",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Ганжур №70",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ganjoor №70"
+   },
+   "source": "https://ganjoor.net/khayyam/robaee/sh70"
+  },
+  {
+   "id": 243,
+   "tag": "life",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Знаешь, почему вольными зовут и лилию, и кипарис? У лилии десять языков, а она молчит. У кипариса две сотни рук, а он ни за чем не тянется.",
+    "en": "Do you know why the lily and the cypress are both called free? The lily has ten tongues and keeps silent. The cypress has two hundred arms and reaches for nothing.",
+    "es": "¿Sabes por qué dicen que el lirio y el ciprés son libres? El lirio tiene diez lenguas y guarda silencio. El ciprés tiene doscientos brazos y no los extiende para pedir nada.",
+    "ky": "Лилия менен кипаристи эмнеге эркин дешет, билесиңби? Лилиянын он тили бар, бирок унчукпайт. Кипаристин эки жүз колу бар, бирок эч нерсеге кол сунбайт.",
+    "uz": "Savsan bilan sarvni nega ozod deyishlarini bilasanmi? Savsanning o‘nta tili bor, ammo indamaydi. Sarvning ikki yuzta qo‘li bor, ammo hech narsaga qo‘l uzatmaydi."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Рамезани №410",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Ramezani ed. #410",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de Ramezani n.º 410",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Рамезанинин басылмасы №410",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ramazoniy nashri №410"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_%28%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D8%B1%D9%85%D8%B6%D8%A7%D9%86%DB%8C%29/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B4%DB%B0%DB%B1_%E2%80%94_%DB%B4%DB%B8%DB%B0#:~:text=%D8%AF%D8%A7%D9%86%DB%8C%20%D8%B2%20%DA%86%D9%87%20%D8%B1%D9%88%DB%8C%20%D8%A7%D9%88%D9%81%D8%AA%D8%A7%D8%AF%D8%B3%D8%AA%20%D9%88%20%DA%86%D9%87%20%D8%B1%D8%A7%D9%87"
+  },
+  {
+   "id": 244,
+   "tag": "friends",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "За достойного человека я готов отдать душу. Что мне стоит склонить голову у его ног? А хочешь узнать, что такое ад? Попробуй провести время в обществе негодяев.",
+    "en": "I’d give my soul for a person of worth. What would it cost me to bow at their feet? And if you want to know what hell is, try spending time in the company of scoundrels.",
+    "es": "Por una persona de bien daría el alma. ¿Qué me cuesta inclinar la cabeza a sus pies? Y si quieres saber qué es el infierno, prueba a pasar un rato en compañía de canallas.",
+    "ky": "Жакшы адам үчүн жанымды аябайм. Анын бутуна баш ийип коюу мага кеппи? Тозок деген эмне экенин билгиң келеби? Жаман адамдар менен бир отуруп көр.",
+    "uz": "Munosib inson uchun jonimni ham ayamayman. Uning poyiga bosh qo‘yish menga nima bo‘pti? Do‘zax nimaligini bilmoqchimisan? Nokaslar bilan bir suhbatlashib ko‘r."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Рамезани №192",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Ramezani ed. #192",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de Ramezani n.º 192",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Рамезанинин басылмасы №192",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ramazoniy nashri №192"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_%28%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D8%B1%D9%85%D8%B6%D8%A7%D9%86%DB%8C%29/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B1%DB%B0%DB%B1_%E2%80%94_%DB%B2%DB%B0%DB%B0#:~:text=%D8%AC%D8%A7%D9%86%D9%85%20%D8%A8%D9%81%D8%AF%D8%A7%DB%8C%20%D8%A2%D9%86%DA%A9%D9%87%20%D8%A7%D9%88%20%D8%A7%D9%87%D9%84%20%D8%A8%D9%88%D8%AF"
+  },
+  {
+   "id": 245,
+   "tag": "friends",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Пусть мне поднесут живую воду Хизра, пусть сама Венера играет для меня, а Иисус составит мне компанию. Только какое тут веселье, если сердце не на месте?",
+    "en": "Let them bring me Khidr’s water of life, let Venus herself play music for me and Jesus keep me company. What joy could I take in any of it if my heart were ill at ease?",
+    "es": "Que me traigan el agua de la vida de Jidr, que la mismísima Venus toque para mí y que Jesús me haga compañía. ¿Cómo voy a disfrutar de todo eso si tengo el corazón en un puño?",
+    "ky": "Мага Кызырдын өмүр суусун алып келишсин, Чолпондун өзү күү чертип, Иса пайгамбар жанымда отурсун. Жүрөгүм тынч болбосо, мунун баары мени кантип кубантат?",
+    "uz": "Mayli, menga Xizrning obi hayotini keltirishsin, Zuhroning o‘zi kuy chalsin, Iso menga hamroh bo‘lsin. Ko‘nglim joyida bo‘lmasa, bularning bari meni qanday quvontirsin?"
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Рамезани №97",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Ramezani ed. #97",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de Ramezani n.º 97",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Рамезанинин басылмасы №97",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ramazoniy nashri №97"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_%28%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D8%B1%D9%85%D8%B6%D8%A7%D9%86%DB%8C%29/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B1_%E2%80%94_%DB%B1%DB%B0%DB%B0#:~:text=%D8%B3%D8%A7%D9%82%DB%8C%20%D8%A8%D8%A8%D8%B1%D9%85%20%DA%AF%D8%B1%20%D8%A8%D8%AA%20%DB%8C%D8%A7%D9%82%D9%88%D8%AA%20%D9%84%D8%A8%D8%B3%D8%AA"
   }
  ]
 }
