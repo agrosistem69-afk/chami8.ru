@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "items": [
   {
    "id": 45,
@@ -4280,6 +4280,216 @@
     "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ramazoniy nashri №384"
    },
    "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_%28%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D8%B1%D9%85%D8%B6%D8%A7%D9%86%DB%8C%29/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B3%DB%B0%DB%B1_%E2%80%94_%DB%B4%DB%B0%DB%B0#:~:text=%D8%B2%DB%8C%D9%86%20%DA%AF%D9%86%D8%A8%D8%AF%20%DA%AF%D8%B1%D8%AF%D9%86%D8%AF%D9%87%20%D8%A8%D8%AF%D8%A7%D9%81%D8%B9%D8%A7%D9%84%DB%8C%20%D8%A8%DB%8C%D9%86"
+  },
+  {
+   "id": 256,
+   "tag": "tea",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Мы накрыли винную бочку плащом отшельника, а для омовения взяли пыль с пола таверны. Вдруг здесь, в таверне, нам удастся найти те годы, что мы потеряли в медресе?",
+    "en": "We draped an ascetic’s cloak over the wine jar and used the dust of the tavern for our ritual cleansing. Perhaps here in the tavern we’ll find the years we lost in the schools.",
+    "es": "Cubrimos la tinaja de vino con el manto de un asceta y nos purificamos con el polvo de la taberna. ¿Y si aquí, en la taberna, encontráramos los años que perdimos en las madrasas?",
+    "ky": "Шарап куюлган чоң кумураны дервиштин чапаны менен жаап, майкананын чаңы менен таяммум кылдык. Балким, медреселерде жоготкон жылдарыбызды ушул майканадан таап аларбыз?",
+    "uz": "May xumining og‘zini zohidning xirqasi bilan yopdik, mayxona tuprog‘i bilan tayammum qildik. Balki madrasalarda yo‘qotgan yillarimizni shu mayxonadan toparmiz?"
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Рамезани №362",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Ramezani ed. #362",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de Ramezani n.º 362",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Рамезанинин басылмасы №362",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ramazoniy nashri №362"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_%28%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D8%B1%D9%85%D8%B6%D8%A7%D9%86%DB%8C%29/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B3%DB%B0%DB%B1_%E2%80%94_%DB%B4%DB%B0%DB%B0#:~:text=%D9%85%D8%A7%20%D8%AE%D8%B1%D9%82%D9%87%D9%94%20%D8%B2%D9%87%D8%AF%20%D8%A8%D8%B1%20%D8%B3%D8%B1%20%D8%AE%D9%8F%D9%85%20%DA%A9%D8%B1%D8%AF%DB%8C%D9%85"
+  },
+  {
+   "id": 257,
+   "tag": "tea",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Господи, ты разбил мой кувшин, всё вино пролил на землю. Вот и кончилось моё веселье. Прости за дерзость, Господи, да неужели ты сам захмелел?",
+    "en": "Lord, you broke my jug and spilled all my wine on the ground. There goes my merriment. Forgive my cheek, Lord, but have you had a drop too much yourself?",
+    "es": "Señor, me rompiste el cántaro y derramaste todo mi vino por el suelo. Se acabó mi fiesta. Perdona mi atrevimiento, Señor, ¿no será que tú también has bebido de más?",
+    "ky": "Кудайым, кумурамды сындырып, шарабымдын баарын жерге төктүң. Ушуну менен оюн-күлкүм да бүттү. Кечир мени, Кудайым, өзүң да кызып калдыңбы?",
+    "uz": "Ey Xudoyim, ko‘zamni sindirding, bor sharobimni yerga to‘kding. Aysh-u ishratim ham tugadi. Beodobligimni kechir, Xudoyim, o‘zing ham mast bo‘lib qoldingmi?"
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Рамезани №418",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Ramezani ed. #418",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de Ramezani n.º 418",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Рамезанинин басылмасы №418",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ramazoniy nashri №418"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_%28%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D8%B1%D9%85%D8%B6%D8%A7%D9%86%DB%8C%29/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B4%DB%B0%DB%B1_%E2%80%94_%DB%B4%DB%B8%DB%B0#:~:text=%D8%A7%D8%A8%D8%B1%DB%8C%D9%82%20%D9%85%DB%8C%20%D9%85%D8%B1%D8%A7%20%D8%B4%DA%A9%D8%B3%D8%AA%DB%8C%20%D8%B1%D8%A8%D9%91%DB%8C"
+  },
+  {
+   "id": 258,
+   "tag": "dream",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Когда-то ты обходился без еды и сна. Сошлись четыре стихии, и теперь тебе нужно и то и другое. Когда каждая заберёт свой подарок обратно, ты снова станешь таким, как вначале.",
+    "en": "Once you had no need of food or sleep. Then the four elements got together and left you needing both. Each will take back its gift, and you’ll be as you were at the start.",
+    "es": "Hubo un tiempo en que no necesitabas comer ni dormir. Luego se juntaron los cuatro elementos y pasaste a necesitar ambas cosas. Cada uno recogerá lo que te dio y volverás a ser como al principio.",
+    "ky": "Бир кезде сага тамак да, уйку да керек эмес эле. Анан төрт стихия биригип, сени экөөнө тең муктаж кылды. Ар бири өз бергенин кайра алат да, сен баштагы калыбыңа келесиң.",
+    "uz": "Bir paytlar senga na ovqat, na uyqu kerak edi. Keyin to‘rt unsur birlashib, seni ikkoviga ham muhtoj qildi. Har biri berganini qaytarib oladi, sen esa yana avvalgi holingga qaytasan."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Йекани №330",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Yekani ed. #330",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de Yekani n.º 330",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Йеканинин басылмасы №330",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Yekaniy nashri №330"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D9%86%D8%A7%D8%AF%D8%B1%D9%87_%D8%A7%DB%8C%D8%A7%D9%85_%D8%AD%DA%A9%DB%8C%D9%85_%D8%B9%D9%85%D8%B1_%D8%AE%DB%8C%D8%A7%D9%85/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85/%D8%A2%D9%86%DB%8C_%DA%A9%D9%87_%D9%86%D8%A8%D9%88%D8%AF%D8%AA_%D8%A8%D8%AE%D9%88%D8%B1_%D9%88_%D8%AE%D9%88%D8%A7%D8%A8_%D9%88_%D9%86%DB%8C%D8%A7%D8%B2"
+  },
+  {
+   "id": 259,
+   "tag": "dream",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Виночерпий, утро выхватило у ночи чёрное знамя! Вставай, скорей подай вина. Пусть раскроются два сонных нарцисса — твои глаза. Долгий сон ещё впереди.",
+    "en": "Cupbearer, morning has snatched the black banner from night! Open your eyes, those two sleepy daffodils. Get up and pour the wine. There’ll be plenty of time for sleep.",
+    "es": "¡Copero, la mañana le ha arrebatado a la noche su bandera negra! Abre los ojos, esos dos narcisos soñolientos. Levántate y sirve el vino. Ya tendrás tiempo de sobra para dormir.",
+    "ky": "Эй, шарапчы, таң түндүн кара туусун жулуп алды! Уйкусураган эки наргистей көзүңдү ач. Тур да, шарап куй. Уйкуңду кийин деле кандырасың.",
+    "uz": "Ey soqiy, tong tunning qora bayrog‘ini tortib oldi! Uyqu bosgan ikki nargisdek ko‘zlaringni och. Tur, sharob quy. Uyquga hali to‘yib olasan."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Йекани №248",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Yekani ed. #248",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de Yekani n.º 248",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Йеканинин басылмасы №248",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Yekaniy nashri №248"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D9%86%D8%A7%D8%AF%D8%B1%D9%87_%D8%A7%DB%8C%D8%A7%D9%85_%D8%AD%DA%A9%DB%8C%D9%85_%D8%B9%D9%85%D8%B1_%D8%AE%DB%8C%D8%A7%D9%85/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85/%D8%B3%D8%A7%D9%82%DB%8C_%D8%B9%D9%84%D9%85_%D8%B3%DB%8C%D8%A7%D9%87_%D8%B4%D8%A8_%D8%B5%D8%A8%D8%AD_%D8%B1%D8%A8%D9%88%D8%AF"
+  },
+  {
+   "id": 260,
+   "tag": "love",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Я влюблён в твой хмельной взгляд. Ты свеча, и весь мир кружит вокруг тебя, как мотылёк. Знаешь, что стало с моим сердцем? Оно нашло в тебе дом, а ты — в нём.",
+    "en": "I’m in love with that intoxicating look in your eyes. You’re a candle and the whole world circles you like a moth. Do you know what became of my heart? It found a home in you, and you in it.",
+    "es": "Me enamoró tu mirada embriagadora. Eres una vela y el mundo entero gira a tu alrededor como una polilla. ¿Sabes qué fue de mi corazón? Encontró su hogar en ti, y tú en él.",
+    "ky": "Мен сенин мас кылган көз карашыңа ашыкмын. Сен шамсың, бүт дүйнө көпөлөктөй сени айланат. Жүрөгүм эмне болгонун билесиңби? Ал сенден үй тапты, сен болсо андан.",
+    "uz": "Meni mast qilgan nigohingga oshiqman. Sen shamsan, butun dunyo atrofingda parvona. Yuragimga nima bo‘lganini bilasanmi? U sendan uy topdi, sen esa undan."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Йекани №86",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Yekani ed. #86",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de Yekani n.º 86",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Йеканинин басылмасы №86",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Yekaniy nashri №86"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D9%86%D8%A7%D8%AF%D8%B1%D9%87_%D8%A7%DB%8C%D8%A7%D9%85_%D8%AD%DA%A9%DB%8C%D9%85_%D8%B9%D9%85%D8%B1_%D8%AE%DB%8C%D8%A7%D9%85/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85/%D8%AF%D9%84_%D8%B9%D8%A7%D8%B4%D9%82_%DA%86%D8%B4%D9%85_%D9%85%D8%B3%D8%AA_%D9%88_%D8%AA%D8%B1%DA%A9%D8%A7%D9%86%D9%87_%D8%AA%D8%B3%D8%AA"
+  },
+  {
+   "id": 261,
+   "tag": "love",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Любовь — солнце на вечном небе, птица доброй вести в саду. Соловьиные жалобы ещё не любовь. Любить — это дойти до последнего вздоха без единой жалобы.",
+    "en": "Love is the sun in the everlasting sky, the bird of good fortune in the garden. It’s easy to sing of longing like a nightingale. To love is to reach the end of life without a word of complaint.",
+    "es": "El amor es el sol del cielo eterno, el ave de buen augurio en el jardín. Es fácil cantar las penas como el ruiseñor. Amar es llegar al final de la vida sin una sola queja.",
+    "ky": "Сүйүү — түбөлүк асмандагы күн, бактагы жакшылыктын жарчысы болгон куш. Булбулдай сайрап, муңуңду төгүү оңой. Бир да жолу даттанбай, өмүрүңдүн акырына чейин сүйүү — мына ушул чыныгы сүйүү.",
+    "uz": "Ishq abadiy osmonning quyoshi, bog‘dagi baxt qushidir. Bulbuldek nola qilish oson. Bir bor ham shikoyat qilmay, umr oxirigacha sevish — mana shu ishq."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Йекани №69",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Yekani ed. #69",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de Yekani n.º 69",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Йеканинин басылмасы №69",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Yekaniy nashri №69"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D9%86%D8%A7%D8%AF%D8%B1%D9%87_%D8%A7%DB%8C%D8%A7%D9%85_%D8%AD%DA%A9%DB%8C%D9%85_%D8%B9%D9%85%D8%B1_%D8%AE%DB%8C%D8%A7%D9%85/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85/%D8%AE%D9%88%D8%B1%D8%B4%DB%8C%D8%AF_%D8%B3%D9%BE%D9%87%D8%B1_%D9%84%D8%A7%DB%8C%D8%B2%D8%A7%D9%84%DB%8C_%D8%B9%D8%B4%D9%82%D8%B3%D8%AA"
+  },
+  {
+   "id": 262,
+   "tag": "life",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Погляди на этих вельмож. У каждого важная должность, а от забот им и жизнь не мила. Удивительно, что того, кто свободен от их жажды наживы, они и за человека не считают.",
+    "en": "Look at those dignitaries. Each holds high office, yet their worries have made them sick of life. And here’s the curious thing. Anyone free of their greed hardly counts as human in their eyes.",
+    "es": "Mira a esos señores. Todos ocupan altos cargos y las preocupaciones les han quitado las ganas de vivir. Y lo curioso es que a quien no comparte su codicia ni siquiera lo consideran persona.",
+    "ky": "Бул төрөлөрдү карачы. Ар биринин кызматы чоң, бирок түйшүктөн жашоодон да тажашкан. Кызыгы, өздөрүндөй ач көз болбогон кишини адам ордуна да көрүшпөйт.",
+    "uz": "Bu amaldorlarni ko‘r. Har biri katta mansabda, lekin tashvishdan jonidan bezgan. Qizig‘i shuki, o‘zlaridek mol-dunyoga hirs qo‘ymagan kishini odam o‘rnida ham ko‘rishmaydi."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Йекани №187",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Yekani ed. #187",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de Yekani n.º 187",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Йеканинин басылмасы №187",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Yekaniy nashri №187"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D9%86%D8%A7%D8%AF%D8%B1%D9%87_%D8%A7%DB%8C%D8%A7%D9%85_%D8%AD%DA%A9%DB%8C%D9%85_%D8%B9%D9%85%D8%B1_%D8%AE%DB%8C%D8%A7%D9%85/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85/%D8%A7%DB%8C%D9%86_%D8%AC%D9%85%D8%B9_%D8%A7%DA%A9%D8%A7%D8%A8%D8%B1_%DA%A9%D9%87_%D9%85%D9%86%D8%A7%D8%B5%D8%A8_%D8%AF%D8%A7%D8%B1%D9%86%D8%AF"
+  },
+  {
+   "id": 263,
+   "tag": "life",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Проживи хоть двести лет, хоть триста, хоть тысячу. Из этого старого дома тебя всё равно однажды вынесут. И будь ты царём или нищим на базаре, под конец цена вам обоим одна.",
+    "en": "Live two hundred years, three hundred, even a thousand. One day they’ll carry you out of this old house all the same. A king and a beggar in the marketplace fetch the same price in the end.",
+    "es": "Vivas doscientos años, trescientos o hasta mil, algún día te sacarán en brazos de esta vieja casa. Al final, el rey y el mendigo del mercado tienen el mismo precio.",
+    "ky": "Эки жүз жыл жаша, үч жүз жыл жаша, мейли, миң жыл жаша. Баары бир күндөрдүн биринде сени бул эски үйдөн көтөрүп чыгышат. Акыры падыша менен базардагы кайырчынын баасы бир болот.",
+    "uz": "Ikki yuz yil yashaysanmi, uch yuzmi, hatto ming yilmi, baribir bir kuni seni bu eski uydan ko‘tarib olib chiqishadi. Oxirida shoh bilan bozordagi gadoyning bahosi bir."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Рамезани №287",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Ramezani ed. #287",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de Ramezani n.º 287",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Рамезанинин басылмасы №287",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Ramazoniy nashri №287"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_%28%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D8%B1%D9%85%D8%B6%D8%A7%D9%86%DB%8C%29/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B2%DB%B0%DB%B1_%E2%80%94_%DB%B3%DB%B0%DB%B0#:~:text=%D8%B9%D9%85%D8%B1%D8%AA%20%DA%86%D9%87%20%D8%AF%D9%88%20%D8%B5%D8%AF%20%D8%A8%D9%88%D8%AF%20%DA%86%D9%87%20%D8%B3%DB%8C%D8%B5%D8%AF%20%DA%86%D9%87%20%D9%87%D8%B2%D8%A7%D8%B1"
+  },
+  {
+   "id": 264,
+   "tag": "friends",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Под старым небом, которое вечно выдумывает что-нибудь новое, будь с другом так близок, словно вы оба выглядываете из одного ворота рубахи. А чашу из рук не выпускай. Спор о начале и конце времён затянется.",
+    "en": "Under this old sky that’s always dreaming up something new, stay so close to your friend that both your heads could fit through one shirt collar. Keep your cup in hand. The talk about the beginning and end of time will be long.",
+    "es": "Bajo este cielo viejo que siempre inventa algo nuevo, quédate tan cerca de tu amigo que los dos asoméis la cabeza por el cuello de una sola camisa. No sueltes la copa. La charla sobre el principio y el fin de los tiempos va para largo.",
+    "ky": "Дайыма жаңы бир нерсе ойлоп тапкан эски асмандын алдында досуң экөөң бир көйнөктүн жакасынан баш чыгаргандай жакын болгула. Чөйчөгүңдү колуңдан түшүрбө. Замандын башы менен аягы тууралуу кеп узакка созулат.",
+    "uz": "Har dam bir yangilik o‘ylab topadigan bu keksa osmon ostida do‘sting bilan bir yoqadan bosh chiqargin. Qadahni qo‘ldan qo‘yma. Zamonning boshi va oxiri haqidagi gap uzoqqa cho‘ziladi."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Йекани №459",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Yekani ed. #459",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de Yekani n.º 459",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Йеканинин басылмасы №459",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Yekaniy nashri №459"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D9%86%D8%A7%D8%AF%D8%B1%D9%87_%D8%A7%DB%8C%D8%A7%D9%85_%D8%AD%DA%A9%DB%8C%D9%85_%D8%B9%D9%85%D8%B1_%D8%AE%DB%8C%D8%A7%D9%85/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85/%D8%AF%D8%B1_%D8%AF%D8%A7%D9%85%D9%86_%D8%A7%DB%8C%D9%86_%DA%86%D8%B1%D8%AE_%D9%86%D9%88_%D8%A7%D9%86%DA%AF%DB%8C%D8%B2_%DA%A9%D9%87%D9%86"
+  },
+  {
+   "id": 265,
+   "tag": "friends",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Загляни в себя и увидишь, как Друг ведёт тебя. Куда ни поглядишь, всюду Он. Вот бы тебе глаза, способные Его разглядеть! Ведь Он в тебе самом, от макушки до пят.",
+    "en": "Look within and see how the Friend guides you. Wherever you look, there He is. If only you had eyes to see Him! From the crown of your head to the soles of your feet, He is there in you.",
+    "es": "Mira en tu interior y verás cómo te guía el Amigo. Dondequiera que mires, allí está Él. ¡Si tuvieras ojos para verlo! En ti mismo, de la cabeza a los pies, está Él.",
+    "ky": "Өзүңдүн ички дүйнөңө үңүлүп, Дос сага кантип жол көрсөтүп жатканын көр. Кайда караба, бардык жерде Ал. Аны көрө билген көзүң болсо кана! Төбөңдөн таманыңа чейин бүтүндөй өзүңдө Ал бар.",
+    "uz": "O‘z ichingga boq, Do‘st senga qanday yo‘l ko‘rsatayotganini ko‘r. Qayoqqa qarama, hamma joyda U. Qaniydi, Uni ko‘radigan ko‘zing bo‘lsa! O‘zingda, boshingdan tovoninggacha, U bor."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Йекани №458",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · Yekani ed. #458",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de Yekani n.º 458",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Йеканинин басылмасы №458",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · Yekaniy nashri №458"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D9%86%D8%A7%D8%AF%D8%B1%D9%87_%D8%A7%DB%8C%D8%A7%D9%85_%D8%AD%DA%A9%DB%8C%D9%85_%D8%B9%D9%85%D8%B1_%D8%AE%DB%8C%D8%A7%D9%85/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85/%D8%AF%D8%B1_%D8%AE%D9%88%D8%AF_%D9%86%DA%AF%D8%B1_%D9%88_%D9%87%D8%AF%D8%A7%DB%8C%D8%AA_%D8%AF%D9%88%D8%B3%D8%AA_%D8%A8%D8%A8%DB%8C%D9%86"
   }
  ]
 }
