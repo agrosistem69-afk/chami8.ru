@@ -1,0 +1,79 @@
+/* Fu library, using the tea house's existing paper, gold and ink palette. */
+.fl-page {margin:0;background:#f4ead4;color:#282e27;font:18px/1.6 Georgia,"Times New Roman",serif}
+.fl-page *,.fl-home *{box-sizing:border-box}
+.fl-page [hidden],.fl-home [hidden]{display:none!important}
+.fl-page a{color:#27463c;text-underline-offset:3px}
+.fl-page button,.fl-page input{font:inherit}
+.fl-page button,.fl-page a,.fl-page input,.fl-home a{outline-offset:4px}
+.fl-page :focus-visible,.fl-home :focus-visible{outline:2px solid #946b23}
+.fl-wrap{max-width:1160px;margin:auto;padding:0 26px}
+.fl-header{background:#21372e;color:#fff7df;border-bottom:3px solid #b88d45}
+.fl-header-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.fl-header a{color:#fff7df;text-decoration:none}
+.fl-brand{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:bold;white-space:nowrap}
+.fl-seal{display:grid;place-items:center;background:#a4352b;color:#fff8e6;width:42px;height:42px;border:1px solid #e1bb72;font-size:20px}
+.fl-shop,.fl-langs{display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:15px}
+.fl-langs{gap:5px}
+.fl-langs a{padding:4px 8px;border:1px solid transparent;border-radius:4px;font-family:Arial,sans-serif;font-size:12px;letter-spacing:.04em}
+.fl-langs a[aria-current=page]{border-color:#e4ba70;background:#e4ba70;color:#26392e;font-weight:bold}
+.fl-main{padding-top:36px;padding-bottom:52px}
+.fl-hero{display:grid;grid-template-columns:minmax(0,1fr) 150px;align-items:center;gap:34px;padding:30px 4px 35px;border-bottom:1px solid #c7af80}
+.fl-back{font-size:15px}
+.fl-kicker{font:600 13px/1.4 Arial,sans-serif;text-transform:uppercase;letter-spacing:.13em;color:#775a28;margin:22px 0 9px}
+.fl-page h1,.fl-home h2{font-family:Georgia,"Times New Roman",serif;font-weight:normal;color:#263e32;letter-spacing:-.025em;line-height:1.11;margin:3px 0 14px}
+.fl-page h1{font-size:clamp(32px,5vw,57px)}
+.fl-intro{max-width:680px;color:#5e594c;margin:0 0 23px}
+.fl-mascot{width:150px;height:auto;filter:drop-shadow(0 10px 12px #453c2630)}
+.fl-button{display:inline-block;padding:11px 19px;border-radius:4px;text-decoration:none;font-size:16px;line-height:1.4}
+.fl-primary,.fl-page .fl-primary{background:#a4352b;color:#fff8e8}
+.fl-primary:hover{background:#842921}
+.fl-chips{display:flex;gap:8px;flex-wrap:wrap;padding:22px 0}
+.fl-chip{font:500 14px/1.4 Arial,sans-serif;text-decoration:none;border:1px solid #bba779;border-radius:18px;padding:8px 12px;background:#fbf4e4}
+.fl-chip span{font-size:12px;opacity:.83;margin-left:2px}
+.fl-chip:hover,.fl-chip[aria-current=page]{background:#27463c;color:#fff7df;border-color:#27463c}
+.fl-feature{border:1px solid #b8995f;background:linear-gradient(120deg,#e7d9b7,#faf1dc);padding:22px;border-radius:10px;margin:4px 0 36px}
+.fl-feature-label{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#795b2c;font:600 13px/1.4 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px;flex-wrap:wrap}
+.fl-feature-label time{letter-spacing:0}
+.fl-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fl-card{min-width:0;background:#fffaee;border:1px solid #dfcca7;border-radius:8px;padding:22px 24px;display:flex;flex-direction:column;scroll-margin-top:20px;overflow-wrap:anywhere}
+.fl-card:target{border-color:#a4352b;box-shadow:0 0 0 3px #a4352b29}
+.fl-feature .fl-card{border:0;background:transparent;padding:5px 5px 0}
+.fl-feature .fl-quote{font-size:clamp(22px,3vw,30px);max-width:900px}
+.fl-small-title{font:600 12px/1.5 Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;margin:0 0 16px}
+.fl-small-title a{text-decoration:none;color:#775a28}
+.fl-small-title a:hover{text-decoration:underline}
+.fl-quote{color:#2e3b31;font:clamp(19px,2.4vw,24px)/1.5 Georgia,"Times New Roman",serif;margin:0 0 14px}
+.fl-attribution{font:italic 14px/1.5 Georgia,serif;color:#6d6250;margin:0 0 18px}
+.fl-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:auto}
+.fl-actions button,.fl-source{font:500 13px/1.4 Arial,sans-serif;padding:8px 11px;border:1px solid #bbad8c;border-radius:4px;color:#27463c;background:transparent;cursor:pointer;text-decoration:none}
+.fl-actions button:hover,.fl-source:hover{background:#f2e8d0;border-color:#947a42}
+.fl-list-head{display:flex;justify-content:space-between;align-items:end;gap:18px;flex-wrap:wrap}
+.fl-list-head h2{font-weight:normal;line-height:1.15;font-size:32px;margin:0}
+.fl-search{min-width:min(100%,270px);display:grid;gap:4px}
+.fl-search label{font:600 13px/1.4 Arial,sans-serif;color:#605849}
+.fl-search input{border:1px solid #b6a17a;background:#fffaf0;color:#29362e;border-radius:5px;padding:9px 12px;width:100%;font-size:16px}
+.fl-feedback{margin:8px 0;color:#655943;font-size:15px}
+.fl-note{border-top:1px solid #c7af80;margin:32px 0 0;padding-top:14px;color:#6a5b43;font-size:15px}
+.fl-footer{padding:24px 0;background:#e5d6b6;font-size:15px}
+.fl-toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);padding:13px 18px;background:#263d33;color:#fff7df;margin:0;border-radius:6px;max-width:94vw;min-width:180px;width:max-content;overflow-wrap:anywhere;z-index:99;font-size:15px}
+.fl-toast a{color:#ffe0a1}
+.fl-home{padding-top:35px;padding-bottom:35px}
+.fl-home-card{display:grid;grid-template-columns:145px minmax(0,1fr);gap:clamp(15px,4vw,48px);align-items:center;background:linear-gradient(125deg,#e6d7b3,#fff7e6);border:1px solid #bd9d63;border-radius:9px;padding:clamp(24px,5vw,44px);box-shadow:0 8px 28px #5f4b2e12}
+.fl-home-art{display:grid;place-items:center}
+.fl-home-art img{width:min(100%,135px);height:auto}
+.fl-home h2{font-size:clamp(30px,4vw,43px);margin:0 0 7px}
+.fl-home .fl-kicker{margin:0 0 8px}
+.fl-home-count{font-size:14px;color:#725b34;margin:0 0 17px}
+.fl-home .fl-quote{font-size:clamp(20px,2.5vw,27px)}
+.fl-home-links{display:flex;flex-wrap:wrap;gap:10px}
+.fl-home .fl-home-links .btn-ghost{border:1px solid #a79268;color:#294135;background:transparent}
+@media(max-width:720px){
+.fl-wrap{padding-left:16px;padding-right:16px}
+.fl-header-inner{gap:12px}.fl-shop{order:3;width:100%;gap:14px}
+.fl-hero{grid-template-columns:minmax(0,1fr) 82px;gap:12px;padding-top:12px}
+.fl-mascot{width:82px}.fl-grid{grid-template-columns:1fr}.fl-card{padding:19px}
+.fl-feature{padding:16px}.fl-main{padding-top:25px}
+.fl-home-card{grid-template-columns:minmax(0,1fr);gap:12px}
+.fl-home-art{justify-content:start}.fl-home-art img{width:72px}
+}
+@media(prefers-reduced-motion:reduce){.fl-page *,.fl-home *{scroll-behavior:auto!important}}
