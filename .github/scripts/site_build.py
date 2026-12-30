@@ -15,6 +15,7 @@
    поэтому карта собирается здесь, при каждой выкладке).
 """
 import datetime, html, json, os, re, subprocess, sys
+from fu_library import generate as generate_fu
 
 SITE = "https://chami8.ru"
 ARTICLES = "articles"
@@ -125,11 +126,14 @@ def main(out):
         newest = max(d for _, d in arts)
         urls = [(u, max(d, newest) if u == f"{SITE}/{ARTICLES}/" else d) for u, d in urls]
 
-    body = "".join(f"  <url><loc>{u}</loc><lastmod>{d.isoformat()}</lastmod></url>\n" for u, d in urls + arts)
+    fu_urls = generate_fu(out)
+    updated = max(d for _, d in fu_urls)
+    urls = [(u, max(d, updated) if u == SITE + "/" else d) for u, d in urls]
+    body = "".join(f"  <url><loc>{u}</loc><lastmod>{d.isoformat()}</lastmod></url>\n" for u, d in urls + arts + fu_urls)
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + "</urlset>\n")
     open(os.path.join(out, "sitemap-all.xml"), "w", encoding="utf-8").write(xml)
-    print(f"sitemap-all.xml: {len(urls) + len(arts)} адресов")
+    print(f"sitemap-all.xml: {len(urls) + len(arts) + len(fu_urls)} адресов")
 
 
 if __name__ == "__main__":

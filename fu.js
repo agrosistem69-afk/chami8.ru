@@ -94,7 +94,7 @@ if(window.chamiDress) window.chamiDress();
     } else if(state==='wait'){ cBody.innerHTML='<p>'+esc(d.wait)+'</p>'; }
     else if(state==='w'&&cur){
       cBody.innerHTML='<p class="fu-intro">'+esc(line)+'</p>'+(cur.fa?'<div class="fu-zh" lang="fa" dir="rtl">'+esc(cur.fa)+'</div>':'<div class="fu-zh" lang="zh">'+esc(cur.zh)+'</div>')+(cur.py?'<div class="fu-py">'+esc(cur.py)+'</div>':'')+'<p>'+esc(cur.t[l]||cur.t.ru)+'</p><p class="fu-src">— '+esc((cur.s&&(cur.s[l]||cur.s.ru))||'')+'</p>';
-      btn(d.more,showW,1); btn(d.thanks,thanks);
+      btn(d.more,showW,1); btn(d.thanks,thanks); libraryLink();
     } else if(state==='bye'){ cBody.innerHTML='<p>'+esc(line)+'</p>'; }
   }
   window.fuRender=function(){
@@ -109,7 +109,10 @@ if(window.chamiDress) window.chamiDress();
     return pick(d['hi_'+dayPart]);
   }
   function intro(){ var d=L(), K={dream:'introDream',both:'introBoth',love:'introLove',life:'introLife',friends:'introFriends'}, k=(cur&&K[cur.tag])||'introTea'; return pick(d[k].concat(d.introAny)); }
+  function fuGoal(goal, params){ try{ if(typeof window.ym==="function") window.ym(114134559,"reachGoal",goal,params||{}); }catch(e){} }
+  function libraryLink(){ var l=LANG(), names={"ru":"Мудрости Фу","en":"Fu’s wisdom","es":"Sabidurías de Fu","ky":"Фунун нуска сөздөрү","uz":"Fu hikmatlari"}; btn(names[l]||names.ru,function(){ fuGoal("fu_library_open"); location.href="/wisdoms/"+(l==="ru"?"":l+"/"); }); }
   function openChat(){
+    fuGoal("fu_chat_open");
     chat.hidden=false; fu.classList.remove('talk');
     state='ask'; line=pick(L()['hi_'+dayPart]); render();
     requestAnimationFrame(function(){ chat.classList.add('on'); });
@@ -121,7 +124,7 @@ if(window.chamiDress) window.chamiDress();
   function showW(){
     if(!W){ state='wait'; render(); }
     loadW().then(function(){
-      var all=nextW(); state='w'; line=all?pick(L().allHeard):intro();
+      var all=nextW(); fuGoal("fu_wisdom_view",{id:cur.id,topic:cur.tag}); state='w'; line=all?pick(L().allHeard):intro();
       if(mem.heard===5||mem.heard===20||mem.heard===50) line=fill(pick(L().milestone),{n:mem.heard});
       render(); anim('hop');
     });
