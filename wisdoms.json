@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
   {
    "id": 45,
@@ -5120,6 +5120,216 @@
     "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · E. H. Uinfield nashri (1883) №440"
    },
    "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_(%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D9%88%DB%8C%D9%86%D9%81%DB%8C%D9%84%D8%AF)/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B4%DB%B0%DB%B1_%E2%80%94_%DB%B5%DB%B0%DB%B0#:~:text=%D8%A2%D8%B2%D8%A7%D8%B1%D9%90%20%D8%AF%D9%84%D9%90%20%D8%AE%D9%84%D9%82%20%D9%85%D8%AC%D9%88%D8%A6%DB%8C%D9%85%20%D8%B4%D8%A8%DB%8C"
+  },
+  {
+   "id": 296,
+   "tag": "tea",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Стоит мне в час веселья взять чашу, как будто во мне просыпается чудотворец. В самых разных делах творятся чудеса: натура моя — огонь, а слова из неё льются, как вода.",
+    "en": "When I take a cup in a moment of merriment, it is as though a miracle-worker awakens in me. Wonders unfold in all sorts of things: my nature is fire, yet words flow from it like water.",
+    "es": "Cuando tomo una copa en un momento de alegría, es como si despertara en mí un hacedor de milagros. Ocurren prodigios en toda clase de asuntos: mi naturaleza es fuego, pero de ella fluyen las palabras como el agua.",
+    "ky": "Шаңдуу кезде чөйчөктү колума алсам, ичимдеги керемет жаратуучу ойгонгондой болот. Ар түрдүү иштерде кереметтер жаралат: табиятым — от, ал эми сөздөрүм андан суудай агат.",
+    "uz": "Shodlik chog‘ida qadahni qo‘limga olsam, go‘yo ichimda mo‘jizakor uyg‘onadi. Turli ishlarda mo‘jizalar yuz beradi: tabiatim — olov, so‘zlarim esa undan suvdek oqadi."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Э. Г. Уинфилда (1883) №19",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · E. H. Whinfield ed. (1883) #19",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de E. H. Whinfield (1883) n.º 19",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Э. Х. Уинфилддин басылмасы (1883) №19",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · E. H. Uinfield nashri (1883) №19"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_(%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D9%88%DB%8C%D9%86%D9%81%DB%8C%D9%84%D8%AF)/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B1_%E2%80%94_%DB%B1%DB%B0%DB%B0#:~:text=%D8%B1%D9%88%D8%B2%DB%8C%20%DA%A9%D9%87%20%D8%A8%D8%AF%D8%B3%D8%AA%20%D8%A8%D8%B1%20%D9%86%D9%87%D9%85%20%D8%AC%D8%A7%D9%85%D9%90%20%D8%B4%D8%B1%D8%A7%D8%A8"
+  },
+  {
+   "id": 297,
+   "tag": "tea",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Виночерпий, подай мне чашу того напитка, что мил мне, как любимая. Того самого, который одной цепью способен связать и безумца, и человека трезвого рассудка.",
+    "en": "Cupbearer, hand me a cup of the drink that is as dear to me as my beloved. The very one that can bind both the madman and the clear-headed person in a single chain.",
+    "es": "Copero, dame una copa de esa bebida tan querida para mí como mi amada. La que puede enlazar en una sola cadena tanto al loco como a la persona de juicio sereno.",
+    "ky": "Сакы, мага сүйгөнүмдөй кымбат ичимдиктен чөйчөк сун. Акылынан адашкан адамды да, акылы тунук адамды да бир чынжырга байлай алган ошол ичимдиктен.",
+    "uz": "Soqiy, menga yorimdek aziz bo‘lgan ichimlikdan bir qadah uzat. Telbani ham, aqli tiniq odamni ham bir zanjirga bog‘lay oladigan o‘sha ichimlikdan."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Э. Г. Уинфилда (1883) №417",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · E. H. Whinfield ed. (1883) #417",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de E. H. Whinfield (1883) n.º 417",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Э. Х. Уинфилддин басылмасы (1883) №417",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · E. H. Uinfield nashri (1883) №417"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_(%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D9%88%DB%8C%D9%86%D9%81%DB%8C%D9%84%D8%AF)/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B4%DB%B0%DB%B1_%E2%80%94_%DB%B5%DB%B0%DB%B0#:~:text=%D8%B3%D8%A7%D9%82%DB%8C%20%D9%85%DB%8C%D9%90%20%D8%AE%D9%88%D8%B4%DA%AF%D9%88%D8%A7%D8%B1%20%D8%A8%D8%B1%20%D8%AF%D8%B3%D8%AA%D9%85%20%D9%86%D9%87"
+  },
+  {
+   "id": 298,
+   "tag": "dream",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Мы обошли весь свет в поисках волшебной чаши царя Джамшида, в которой виден мир. Днём не отдыхали, ночью не спали. А когда мудрец объяснил нам, что это за чаша, оказалось — мы сами и были ею.",
+    "en": "We travelled the whole world in search of King Jamshid’s wondrous cup, in which the world can be seen. We took no rest by day and found no sleep at night. When a sage explained what the cup was, we discovered that we ourselves were that cup.",
+    "es": "Recorrimos el mundo entero en busca de la copa maravillosa del rey Yamshid, en la que se refleja el mundo. No descansábamos de día ni dormíamos de noche. Cuando un sabio nos explicó qué era esa copa, descubrimos que nosotros mismos éramos esa copa.",
+    "ky": "Биз дүйнө көрүнгөн Жамшид падышанын сыйкырдуу чөйчөгүн издеп, бүт жер жүзүн кыдырдык. Күндүз эс алган жокпуз, түндө уктаган жокпуз. Акылман ал чөйчөктүн сырын түшүндүргөндө, өзүбүз ошол чөйчөк экенибиз билинди.",
+    "uz": "Biz dunyoni ko‘rsatadigan Jamshid podshohning sehrli jomini izlab, butun olamni kezib chiqdik. Kunduzi dam olmadik, kechasi uxlamadik. Donishmand jomning sirini tushuntirganida, o‘zimiz o‘sha jom ekanimiz ayon bo‘ldi."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Э. Г. Уинфилда (1883) №355",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · E. H. Whinfield ed. (1883) #355",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de E. H. Whinfield (1883) n.º 355",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Э. Х. Уинфилддин басылмасы (1883) №355",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · E. H. Uinfield nashri (1883) №355"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_(%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D9%88%DB%8C%D9%86%D9%81%DB%8C%D9%84%D8%AF)/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B3%DB%B0%DB%B1_%E2%80%94_%DB%B4%DB%B0%DB%B0#:~:text=%D8%AF%D8%B1%20%D8%AC%D8%B3%D8%AA%D9%86%D9%90%20%D8%AC%D8%A7%D9%85%D9%90%20%D8%AC%D9%85%20%D8%AC%D9%87%D8%A7%D9%86%20%D9%BE%DB%8C%D9%85%D9%88%D8%AF%DB%8C%D9%85"
+  },
+  {
+   "id": 299,
+   "tag": "dream",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "В нашем доме веселья фальшивая монета не в ходу — метла вымела всё поддельное. И вот выходит из таверны старик: «Поднимай чашу, пока можешь. Сколько веков тебе ещё спать впереди!»",
+    "en": "In our house of merriment counterfeit coins have no currency; the broom has swept all that is false away. An old man emerges from the tavern: “Lift your cup while you can. How many ages of sleep still lie ahead of you!”",
+    "es": "En nuestra casa de alegría no circulan monedas falsas: la escoba ha barrido toda falsedad. Y sale un anciano de la taberna: «Alza la copa mientras puedas. ¡Cuántos siglos de sueño te quedan por delante!».",
+    "ky": "Биздин шаң үйүбүздө жасалма тыйын өтпөйт: шыпыргы жалган нерсенин баарын шыпырып салган. Майканадан бир карыя чыгат: «Колуңдан келгенде чөйчөгүңдү көтөр. Алдыда канча кылым уйку күтүп турат!»",
+    "uz": "Bizning shodlik uyimizda qalbaki tanga o‘tmaydi: supurgi barcha soxtalikni supurib tashlagan. Mayxonadan bir chol chiqadi: «Qo‘lingdan kelganda qadahingni ko‘tar. Oldinda seni necha asrlik uyqu kutib turibdi!»"
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Э. Г. Уинфилда (1883) №37",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · E. H. Whinfield ed. (1883) #37",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de E. H. Whinfield (1883) n.º 37",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Э. Х. Уинфилддин басылмасы (1883) №37",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · E. H. Uinfield nashri (1883) №37"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_(%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D9%88%DB%8C%D9%86%D9%81%DB%8C%D9%84%D8%AF)/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B1_%E2%80%94_%DB%B1%DB%B0%DB%B0#:~:text=%D8%A8%D8%A7%20%D9%85%D8%A7%20%D8%AF%D8%B1%D9%85%D9%90%20%D9%82%D9%84%D8%A8%20%D9%86%D9%85%DB%8C%DA%AF%DB%8C%D8%B1%D8%AF%20%D8%AC%D9%81%D8%AA"
+  },
+  {
+   "id": 300,
+   "tag": "love",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "В твоих губах скрыт источник живой воды. Я даже к чаше тебя ревную: с какой стати её краю целовать твои губы? Клянусь, осушу кувшин до дна за такую дерзость!",
+    "en": "The spring of living water is hidden in your lips. I am jealous even of the cup: what right has its rim to kiss your lips? I swear I shall drain the jug for such audacity!",
+    "es": "En tus labios se esconde la fuente del agua de la vida. Tengo celos hasta de la copa: ¿con qué derecho besa su borde tus labios? ¡Juro que vaciaré la jarra por semejante osadía!",
+    "ky": "Сенин эриндериңде тирүү суунун булагы жашырылган. Сени чөйчөктөн да кызганам: анын жээги сенин эриниңди өбүүгө кандай акысы бар? Ушундай тайманбастыгы үчүн кумураны түбүнө чейин бошотом деп ант берем!",
+    "uz": "Lablaringda tiriklik suvi bulog‘i yashiringan. Seni hatto qadahdan ham rashk qilaman: uning labi sening labingni o‘pishga qanday haqli? Bunday jur’ati uchun ko‘zani tubigacha bo‘shatishga qasam ichaman!"
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Э. Г. Уинфилда (1883) №394",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · E. H. Whinfield ed. (1883) #394",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de E. H. Whinfield (1883) n.º 394",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Э. Х. Уинфилддин басылмасы (1883) №394",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · E. H. Uinfield nashri (1883) №394"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_(%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D9%88%DB%8C%D9%86%D9%81%DB%8C%D9%84%D8%AF)/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B3%DB%B0%DB%B1_%E2%80%94_%DB%B4%DB%B0%DB%B0#:~:text=%D8%A7%DB%8C%20%D8%A2%D8%A8%D9%90%20%D8%AD%DB%8C%D8%A7%D8%AA%20%D9%85%D8%B6%D9%92%D9%85%D8%B1%20%D8%A7%D9%86%D8%AF%D8%B1%20%D9%84%D8%A8%D9%90%20%D8%AA%D9%88"
+  },
+  {
+   "id": 301,
+   "tag": "love",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Не могу быть рядом с тобой, не могу выдержать и минуты разлуки. И никому не смею рассказать о своей тоске. Как странно устроена любовь: трудная доля, печаль, а всё-таки сладкое желание.",
+    "en": "I cannot be beside you, nor can I bear even a moment apart. I dare not tell anyone of my longing. How strangely love is made: a difficult fate, a sorrow, and yet a sweet desire.",
+    "es": "No puedo estar a tu lado ni soportar un solo instante de separación. Tampoco me atrevo a contarle a nadie mi añoranza. ¡Qué extraño es el amor: un destino difícil, una pena y, sin embargo, un dulce deseo!",
+    "ky": "Жаныңда боло албайм, бир көз ирмем айрылууга да чыдай албайм. Сагынычымды эч кимге айтууга даай албайм. Сүйүү кандай таң калыштуу: оор тагдыр, кайгы, бирок ошентсе да таттуу каалоо.",
+    "uz": "Yoningda bo‘lolmayman, ayriliqning bir lahzasiga ham chiday olmayman. Sog‘inchimni hech kimga aytishga ham jur’at etolmayman. Sevgi naqadar g‘alati: og‘ir qismat, g‘am, ammo baribir shirin istak."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Э. Г. Уинфилда (1883) №482",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · E. H. Whinfield ed. (1883) #482",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de E. H. Whinfield (1883) n.º 482",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Э. Х. Уинфилддин басылмасы (1883) №482",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · E. H. Uinfield nashri (1883) №482"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_(%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D9%88%DB%8C%D9%86%D9%81%DB%8C%D9%84%D8%AF)/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B4%DB%B0%DB%B1_%E2%80%94_%DB%B5%DB%B0%DB%B0#:~:text=%D9%86%D9%87%20%D8%B3%D9%88%DB%8C%D9%90%20%D9%88%D8%B5%D8%A7%D9%84%D9%90%20%D8%AA%D9%88%20%D9%85%D8%B1%D8%A7%20%D8%AF%D8%B3%D8%AA%20%D8%B1%D8%B3%DB%8C"
+  },
+  {
+   "id": 302,
+   "tag": "life",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Когда судьба выпускает свою последнюю стрелу, никакой щит уже не поможет. Ни богатство, ни золото, ни почести тут ничего не стоят. Сколько ни всматриваюсь в дела мира, одно лишь добро остаётся настоящей ценностью.",
+    "en": "When fate lets fly its final arrow, no shield can help. Riches, gold and honours are worth nothing then. However closely I look at the affairs of the world, goodness alone proves to have real value.",
+    "es": "Cuando el destino lanza su última flecha, ningún escudo sirve de nada. Ni las riquezas, ni el oro, ni los honores valen entonces. Por más que examine los asuntos del mundo, solo la bondad conserva su verdadero valor.",
+    "ky": "Тагдыр акыркы жебесин учурганда эч бир калкан жардам бере албайт. Байлык да, алтын да, атак-даңк да анда пайдасыз. Дүйнөнүн иштерин канча карасам да, жакшылык гана чыныгы баалуулук болуп калат.",
+    "uz": "Taqdir so‘nggi o‘qini uzganda hech bir qalqon yordam berolmaydi. Boylik, oltin, izzat-u ikrom ham o‘shanda hech narsaga arzimaydi. Dunyo ishlariga qancha tikilsam ham, yolg‘iz ezgulik haqiqiy qadrini saqlab qoladi."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Э. Г. Уинфилда (1883) №97",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · E. H. Whinfield ed. (1883) #97",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de E. H. Whinfield (1883) n.º 97",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Э. Х. Уинфилддин басылмасы (1883) №97",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · E. H. Uinfield nashri (1883) №97"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_(%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D9%88%DB%8C%D9%86%D9%81%DB%8C%D9%84%D8%AF)/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B1_%E2%80%94_%DB%B1%DB%B0%DB%B0#:~:text=%D8%AA%DB%8C%D8%B1%DB%8C%DA%A9%D9%87%20%D8%A7%D8%AC%D9%84%20%DA%A9%D8%B4%D8%AF%20%D8%B3%D9%BE%D8%B1%D9%87%D8%A7%20%D9%87%DB%8C%DA%86%D8%B3%D8%AA"
+  },
+  {
+   "id": 303,
+   "tag": "life",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Если ты вправду разумен, не становись рабом жадности и не роняй достоинства в погоне за наживой. Будь стремителен, как огонь, и текуч, как вода. Но не становись пылью, которую разносит каждый ветер.",
+    "en": "If you are truly wise, do not become a slave to greed or lose your dignity in pursuit of gain. Be swift as fire and flowing as water. But do not become dust scattered by every wind.",
+    "es": "Si de veras eres sensato, no te hagas esclavo de la codicia ni pierdas tu dignidad persiguiendo ganancias. Sé veloz como el fuego y fluye como el agua. Pero no te conviertas en polvo dispersado por cualquier viento.",
+    "ky": "Чындап акылдуу болсоң, ач көздүктүн кулу болбо, пайда кубалап кадыр-баркыңды жоготпо. Оттой шамдагай, суудай агымдуу бол. Бирок ар бир шамал учуруп кетчү чаңга айланба.",
+    "uz": "Chindan aqlli bo‘lsang, ochko‘zlikning quliga aylanma, foyda quvib qadringni yo‘qotma. Olovdek ildam, suvdek ravon bo‘l. Ammo har qanday shamol sochib yuboradigan changga aylanma."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Э. Г. Уинфилда (1883) №403",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · E. H. Whinfield ed. (1883) #403",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de E. H. Whinfield (1883) n.º 403",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Э. Х. Уинфилддин басылмасы (1883) №403",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · E. H. Uinfield nashri (1883) №403"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_(%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D9%88%DB%8C%D9%86%D9%81%DB%8C%D9%84%D8%AF)/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B4%DB%B0%DB%B1_%E2%80%94_%DB%B5%DB%B0%DB%B0#:~:text=%DA%AF%D8%B1%20%D8%A8%D8%A7%20%D8%AE%D8%B1%D8%AF%DB%8C%20%D8%AA%D9%88%20%D8%AD%D8%B1%D8%B5%20%D8%B1%D8%A7%20%D8%A8%D9%86%D8%AF%D9%87%20%D9%85%D8%B4%D9%88"
+  },
+  {
+   "id": 304,
+   "tag": "friends",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Если чужой человек верен мне, он становится родным. Если родной желает мне зла, он мне чужой. Даже горький яд, когда он помогает, становится лекарством, а сладость, которая вредит, — жалом.",
+    "en": "If a stranger is loyal to me, they become kin. If a relative wishes me harm, they become a stranger to me. Even bitter poison, when it helps, becomes a remedy, while sweetness that harms becomes a sting.",
+    "es": "Si un extraño me es leal, se convierte en familia. Si un pariente me desea mal, se vuelve un extraño para mí. Hasta el veneno amargo, cuando ayuda, se convierte en remedio, y la dulzura que hace daño, en aguijón.",
+    "ky": "Чоочун адам мага берилген болсо, ал жакыныма айланат. Тууганым мага жамандык кааласа, ал мен үчүн чоочун. Пайдалы болсо ачуу уу да дарыга, зыян келтирген таттуу нерсе болсо тикенге айланат.",
+    "uz": "Begona odam menga sadoqatli bo‘lsa, u yaqinimga aylanadi. Qarindoshim menga yomonlik tilasa, u men uchun begona. Foydasi tegsa, achchiq zahar ham dori, zarar yetkazgan shirinlik esa nishga aylanadi."
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Э. Г. Уинфилда (1883) №39",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · E. H. Whinfield ed. (1883) #39",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de E. H. Whinfield (1883) n.º 39",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Э. Х. Уинфилддин басылмасы (1883) №39",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · E. H. Uinfield nashri (1883) №39"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_(%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D9%88%DB%8C%D9%86%D9%81%DB%8C%D9%84%D8%AF)/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B1_%E2%80%94_%DB%B1%DB%B0%DB%B0#:~:text=%D8%A8%DB%8C%DA%AF%D8%A7%D9%86%D9%87%20%D8%A7%DA%AF%D8%B1%20%D9%88%D9%81%D8%A7%20%DA%A9%D9%86%D8%AF%20%D8%AE%D9%88%DB%8C%D8%B4%D9%90%20%D9%85%D9%86%20%D8%A7%D8%B3%D8%AA"
+  },
+  {
+   "id": 305,
+   "tag": "friends",
+   "fa": "عمر خیام",
+   "py": "ʿOmar Khayyām · 1048–1131",
+   "t": {
+    "ru": "Если твоё счастье состоит в том, чтобы омрачить спокойное сердце другого, тебе впору оплакивать собственный разум. Какое же это заблуждение!",
+    "en": "If your happiness consists in bringing sorrow to another person’s peaceful heart, it is your own judgment you should mourn. What folly that is!",
+    "es": "Si tu felicidad consiste en entristecer el corazón tranquilo de otra persona, deberías lamentar tu propio juicio. ¡Qué desatino!",
+    "ky": "Эгер өз кубанычыңды башка бирөөнүн тынч жүрөгүнө кайгы салуу менен тапканыңды бакыт деп эсептесең, анда өз акылыңа кайгыр. Мындай жаңылыштык кандай чоң!",
+    "uz": "Agar o‘z quvonchingni boshqa bir insonning tinch ko‘ngliga g‘am solish evaziga topishni baxt deb bilsang, o‘z aqlingga achin. Bunday nodonlik naqadar katta!"
+   },
+   "s": {
+    "ru": "Пересказ рубаи, приписываемого Омару Хайяму (авторство спорно) · изд. Э. Г. Уинфилда (1883) №477",
+    "en": "Retelling of a rubai attributed to Omar Khayyam (authorship disputed) · E. H. Whinfield ed. (1883) #477",
+    "es": "Versión libre de un rubai atribuido a Omar Jayam (autoría discutida) · ed. de E. H. Whinfield (1883) n.º 477",
+    "ky": "Омар Хайямга таандык делген рубаинин эркин баяны (авторлугу талаштуу) · Э. Х. Уинфилддин басылмасы (1883) №477",
+    "uz": "Umar Xayyomga nisbat berilgan ruboiyning erkin bayoni (muallifligi bahsli) · E. H. Uinfield nashri (1883) №477"
+   },
+   "source": "https://fa.wikisource.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%D8%AE%DB%8C%D8%A7%D9%85_(%D8%AA%D8%B5%D8%AD%DB%8C%D8%AD_%D9%88%DB%8C%D9%86%D9%81%DB%8C%D9%84%D8%AF)/%D8%B1%D8%A8%D8%A7%D8%B9%DB%8C%D8%A7%D8%AA_%DB%B4%DB%B0%DB%B1_%E2%80%94_%DB%B5%DB%B0%DB%B0#:~:text=%DA%AF%D8%B1%20%D8%B4%D8%A7%D8%AF%DB%8C%D9%90%20%D8%AE%D9%88%DB%8C%D8%B4%D8%AA%D9%86%20%D8%A8%D8%AF%D8%A7%D9%86%20%D9%85%DB%8C%D8%AF%D8%A7%D9%86%DB%8C"
   }
  ]
 }
